@@ -11,11 +11,21 @@
   * vistas
   * js/scripts_cont
 * Generador de Código
-  * Generar DAO
-  * Generar controller
-  * Generar module
-  * Generar module_cont
-  * Generar cont_js
-* Migraciones
+    * Generar DAO
+    * Generar controller
+    * Generar module
+    * Generar module_cont
+    * Generar cont_js
+* Empezando con jsFramework
+  * Registrar un Módulo en la BD
+  * Creación de Permisos
+  * Crear Módulo
+    * Crear DAO
+    * Crear controller
+    * Crear module y module_cont
+    * Crear cont_js
+    * helpers JavaScript
+  * Gestión de Plugins (Bower)
+* Migraciones 
 
   
