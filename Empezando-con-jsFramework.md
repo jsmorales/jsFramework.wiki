@@ -302,4 +302,4 @@ Para el uso de [jquerycontrollerV2](https://github.com/jsmorales/jquery_controll
 
 ###### helpers JavaScript
 
-Estos helpers son archivos que guardan 
+Estos helpers son archivos que almacenan funciones para que puedan ser accedidas desde cualquier parte del modulo cont_js.
