@@ -2,10 +2,6 @@
 
 > Este framework esta constituido por 4 secciones generales las cuales vamos a ver en detalle.
 
-Antes de empezar:
-
-Se debe crear un módulo por medio de la interfaz en Configuración/Roles, en nuevo rol, en la lista de los modulos hay un botón + para agregar un módulo nuevo.
-
 ## DAO
 La capa DAO es la que interactúa con la base de datos, la clase **GenericoDAO** contiene todas las funciones que ejecutan las peticiones a la base de datos y devuelve un objeto con el resultado de la ejecución.
 
